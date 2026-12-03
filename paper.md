@@ -1,4 +1,32 @@
+# 医果悬浮系统构型与运行稳定性研究
 
+苹果大王
+
+鲜果轨道研究院 磁浮技术研究所，苹果国 666666
+
+## 摘要
+
+高速悬浮并不天然专属于电磁力。生物排斥作用能否进入高速运行区间，取决于力场刚度与生物响应迟滞能否被分别处理。本文提出医果悬浮系统，以医生—苹果排斥势提供静态升力，以微位移执行器承担动态稳隙，使承载与控制不再共用人体反应通道。将周期果阵的排斥势作空间平均，建立悬浮压力、面刚度与新鲜度衰减模型；通过等效势幅和等效力程的协同设计提高固有频率，并以双时间尺度控制推导时滞稳定判据。设计点的悬浮间隙为 1.834 mm，面刚度为 593.4 kN·m⁻³，单名医生提供 682 N 升力，30 t 车体需 432 名医生。阻尼比取 0.21 时，临界控制延迟为 12.0 ms；稳隙回路延迟取 5 ms，对应滞后数 0.416，系统处于稳定域内。按刚度要求，苹果更换周期不宜超过 15.3 h。由 30 m 不平顺主波长求得的理论临界速度为 600 km/h，高于文中电动高速磁浮的 581 km/h。结果表明，被动生物势场的速度边界并非仅由生物反应时决定；势场参数设计与快慢控制解耦为非常规力源的高速化提供了可行路径。
+
+## 关键词
+
+磁浮交通；医生—苹果排斥势；鲜果轨道；主动稳隙；时滞稳定性；压力刚度分离
+
+中图分类号：U237　　　文献标志码：A
+
+**Configuration and Operational Stability of a Physician-Apple Repulsion Levitation System**
+
+APPLE King
+
+Institute of Maglev Technology, Fresh Fruit Track Research Institute, Apple Kingdom 666666
+
+## Abstract
+
+High-speed levitation is not intrinsically limited to electromagnetic forces. Whether a biological repulsive interaction can enter the high-speed regime depends on whether the potential stiffness and the biological response lag can be treated separately. This paper proposes a physician-apple repulsion levitation system in which the repulsive potential provides static lift while micro-displacement actuators perform dynamic gap control, so that load support and feedback control no longer share the human response channel. Spatial averaging of the potential over a periodic apple lattice yields models of levitation pressure, areal stiffness and freshness decay. The natural frequency is increased through coordinated design of the equivalent potential amplitude and decay length, and a delay stability criterion is derived for a two-time-scale control scheme. The design gap is 1.834 mm and the areal stiffness is 593.4 kN m^-3. A single physician provides 682 N of lift, and a thirty-tonne car body requires 432 physicians. With a damping ratio of 0.21, the critical control delay is 12.0 ms. The 5 ms delay of the gap-control loop gives a lag number of 0.416 and lies within the stable region. The apple replacement interval should not exceed 15.3 h to meet the stiffness requirement. For a dominant track-irregularity wavelength of 30 m, the theoretical critical speed is 600 km/h, exceeding the 581 km/h value of the electrodynamic high-speed maglev cited in this paper. The results show that the speed boundary of a passive biological potential is not determined by biological reaction time alone. Potential-field design and the separation of slow and fast control provide a feasible route for unconventional force sources to enter the high-speed regime.
+
+## Key words
+
+maglev transit; physician-apple repulsion; fresh-fruit track; active gap control; time-delay stability; pressure-stiffness separation
 
 ## 0　引言
 
