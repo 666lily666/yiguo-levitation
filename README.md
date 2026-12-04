@@ -4,7 +4,7 @@
 
 ### 把「一天一苹果，医生远离我」写成一篇力学论文
 
-[[📄 在线预览]](http://rubbish.argjiemi.cn/catalog/333) · [[🐙 仓库]](https://github.com/666lily666/yiguo-levitation)
+[[📄 论文 PDF]](https://github.com/666lily666/yiguo-levitation/raw/main/医果悬浮系统构型与运行稳定性研究.pdf) · [[🔗 在线预览]](http://rubbish.argjiemi.cn/catalog/333)
 
 **1.834 mm 悬浮间隙 · 593.4 kN·m⁻³ 面刚度 · 600 km/h 理论临界速度**
 
@@ -25,6 +25,10 @@
 - 🍏 **运营很诚实**：苹果 15.3 h 换一次，比「一天一苹果」还勤快
 
 > 本文为趣味理论推演，讨论非常规力源悬浮的建模方法，不构成工程验证结论。
+
+## 📥 论文下载
+
+[医果悬浮系统构型与运行稳定性研究.pdf](https://github.com/666lily666/yiguo-levitation/raw/main/医果悬浮系统构型与运行稳定性研究.pdf)（10 页，约 0.9 MB，点击即下载）
 
 ## 🔗 在线预览
 
